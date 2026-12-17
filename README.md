@@ -1,14 +1,24 @@
-# Welcome to your Lovable project
+# Indronil Ai Learning Journey
+
+Build a simple one-page personal website for me.
+
+Name: Indronil Bhattacherjee. I am pursuing my bachelors in Gopalganj Science and Technology University, CSE as major. I am also a finalist of Zero to Launch, AI Build Fest 2026.
+
+Sections: a hero with my name and a short intro, "What I am learning" with 3 cards (AI tools, Data Science, prompt writing), and a contact form that shows a thank-you message on submit (no backend needed).
+
+Clean modern design, mobile friendly. Every button must work.
 
 This project was built with [Lovable](https://lovable.dev).
 
+**Live app**: https://indronil-ai-learning-journey.lovable.app
+
 ## Build with Lovable
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/0daabbf4-55d1-4386-be98-837e364560ee).
 
 - **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
 
 ## Development
 
@@ -20,10 +30,3 @@ cd <repository-name>
 npm i
 npm run dev
 ```
-
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
